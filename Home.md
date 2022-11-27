@@ -1,5 +1,5 @@
-# 1 Anlegen des Projektes
-## 1.1 Neu in IntelliJ mit  **Spring Initializr**
+# 1 Project creation
+## 1.1 In IntelliJ with **Spring Initializr**
 1. File > New > Project...
 2. Select "Spring Initializr" on the left below "Generators"
 3. Insert Name: maintenance_monitor
